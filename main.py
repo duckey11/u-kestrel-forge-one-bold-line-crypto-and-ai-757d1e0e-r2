@@ -5,7 +5,7 @@ Writes a single bold prediction line to /output/entry.txt.
 """
 import os
 
-ENTRY = "On 1 July 2027 OpenAI buys 50,000 BTC with compute revenue while Foundry USA moves 12 percent of its hashrate to AI training, and GPU rental income tops block rewards for the first time."
+ENTRY = "On 1 July 2027 OpenAI buys 50,000 BTC with compute revenue while Foundry USA redirects 12 percent of its hashrate to AI training, and GPU rental income tops block rewards for the first time."
 
 
 def main():
